@@ -475,7 +475,7 @@ Active REST Endpoints:
 - `GET  /api/profile` — Fetch student profile (Bearer token)
 - `PUT  /api/profile` — Update student profile (Bearer token)
 
-##Implementation Images 
+## Implementation Images 
 <img width="1600" height="755" alt="image" src="https://github.com/user-attachments/assets/723f1d3e-ebe9-4d6f-b000-cd5cf5006623" />
 
 <img width="1600" height="754" alt="image" src="https://github.com/user-attachments/assets/6255d08e-7393-431b-b83c-54bc84b68aa4" />
