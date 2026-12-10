@@ -474,3 +474,15 @@ Active REST Endpoints:
 - `POST /api/auth/login` — Sign in and obtain JWT
 - `GET  /api/profile` — Fetch student profile (Bearer token)
 - `PUT  /api/profile` — Update student profile (Bearer token)
+
+##Implementation Images 
+<img width="1600" height="755" alt="image" src="https://github.com/user-attachments/assets/723f1d3e-ebe9-4d6f-b000-cd5cf5006623" />
+
+<img width="1600" height="754" alt="image" src="https://github.com/user-attachments/assets/6255d08e-7393-431b-b83c-54bc84b68aa4" />
+
+<img width="1231" height="897" alt="image" src="https://github.com/user-attachments/assets/c5157a18-8de6-4250-8f09-8200c6bed260" />
+
+<img width="1491" height="722" alt="image" src="https://github.com/user-attachments/assets/4c61cf61-50fe-4b52-a3fb-3cbf712a426f" />
+
+<img width="1525" height="878" alt="image" src="https://github.com/user-attachments/assets/ca04327c-d4e0-48f4-b1e9-73a465e57fc0" />
+
